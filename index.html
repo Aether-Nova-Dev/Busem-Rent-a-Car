@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Büşem Rent A Car · Girne'de 7/24 araç kiralama</title>
+  <meta name="description" content="Girne Ziya Rızkı Caddesi'nde 7 gün 24 saat açık araç kiralama. Kartla, telefonla temassız ya da teslimatta ödeme." data-i18n-content="meta">
+  <meta name="theme-color" content="#0b1622">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316181b'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23f3ede3'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="/pano/day-2048.webp" type="image/webp" crossorigin="anonymous">
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <header class="bar">
+    <a class="brand" href="#top" rel="home">Büşem</a>
+    <nav class="links" aria-label="Bölümler" data-i18n-aria="nav">
+      <a href="#filo" data-i18n="navFleet">Filo</a>
+      <a href="#kosullar" data-i18n="navTerms">Koşullar</a>
+      <a href="#konum" data-i18n="navFind">Konum</a>
+      <a href="#iletisim" data-i18n="navContact">İletişim</a>
+    </nav>
+    <button class="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
+    <a class="call-mini" href="tel:+905428528335" data-i18n="call">Hemen ara</a>
+  </header>
+
+  <canvas class="stage" aria-hidden="true"></canvas>
+
+  <main id="main">
+    <section class="scene opening" id="top" data-scene="opening">
+      <div class="panel dark">
+        <h1 class="title">
+          <span data-i18n="h1a">Girne'de araç kiralama,</span>
+          <span data-i18n="h1b">günün her saati.</span>
+        </h1>
+        <p class="context" data-i18n="lead">Ziya Rızkı Caddesi'ndeki ofisimiz 7 gün 24 saat açık. Kartla, telefonla temassız ya da teslimatta ödeyin.</p>
+        <div class="actions">
+          <a class="ts-button light" href="tel:+905428528335" data-i18n="call">Hemen ara</a>
+          <a class="ts-button quiet light" href="https://wa.me/905428528335" rel="noopener" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="clue" aria-labelledby="clue-h">
+      <div class="panel">
+        <h2 id="clue-h" data-i18n="clueH">Gece 3'te de buradayız.</h2>
+        <p data-i18n="clueP">Ofisimiz gece gündüz açık. Planınız son dakikada değişse de arayabilirsiniz.</p>
+      </div>
+    </section>
+
+    <div class="flat">
+      <section class="sheet wide split" aria-labelledby="spin-h">
+        <div class="intro">
+          <h2 id="spin-h" data-i18n="spinH">Aracı her yönden görün.</h2>
+          <p data-i18n="spinP">Filomuzdan gerçek bir araç, telefonla çekilmiş gerçek görüntüyle. Sayfayı kaydırdıkça ya da aracı sürükledikçe döner.</p>
+        </div>
+        <div class="spin">
+          <div class="spin-view">
+            <img alt="" hidden data-i18n-alt="spinAlt">
+            <p class="ph" data-i18n="spinPh">Bu alana filomuzdan bir aracın 360° videosu gelecek.</p>
+          </div>
+          <label class="turn"><span data-i18n="turn">Döndür</span><input type="range" min="0" max="0" value="0" disabled></label>
+        </div>
+      </section>
+
+      <section class="sheet wide" id="filo" aria-labelledby="fleet-h">
+        <div class="intro">
+          <h2 id="fleet-h" class="big" data-i18n="fleetH">Filomuz</h2>
+          <p data-i18n="fleetP">Instagram'da paylaştığımız gerçek araçlar. Fiyat ve müsaitlik için arayın.</p>
+        </div>
+        <article class="car">
+          <p class="ph photo" data-i18n="carPhoto">Instagram fotoğrafı</p>
+          <div class="car-info">
+            <h3 data-i18n="carName">[Marka Model]</h3>
+            <dl class="specs">
+              <div><dt data-i18n="year">Yıl</dt><dd data-i18n="yearV">[Yıl]</dd></div>
+              <div><dt data-i18n="gear">Vites</dt><dd data-i18n="gearV">[Otomatik / Manuel]</dd></div>
+              <div><dt data-i18n="fuel">Yakıt</dt><dd data-i18n="fuelV">[Benzin / Dizel / Hibrit]</dd></div>
+              <div><dt data-i18n="seats">Koltuk</dt><dd data-i18n="seatsV">[Kişi sayısı]</dd></div>
+            </dl>
+            <p><strong data-i18n="features">Özellikler:</strong> <span data-i18n="featuresV">[Klima, Bluetooth, geri görüş kamerası…]</span></p>
+          </div>
+        </article>
+        <article class="car flip">
+          <p class="ph photo" data-i18n="carPhoto">Instagram fotoğrafı</p>
+          <div class="car-info">
+            <h3 data-i18n="carName">[Marka Model]</h3>
+            <dl class="specs">
+              <div><dt data-i18n="year">Yıl</dt><dd data-i18n="yearV">[Yıl]</dd></div>
+              <div><dt data-i18n="gear">Vites</dt><dd data-i18n="gearV">[Otomatik / Manuel]</dd></div>
+              <div><dt data-i18n="fuel">Yakıt</dt><dd data-i18n="fuelV">[Benzin / Dizel / Hibrit]</dd></div>
+              <div><dt data-i18n="seats">Koltuk</dt><dd data-i18n="seatsV">[Kişi sayısı]</dd></div>
+            </dl>
+            <p><strong data-i18n="features">Özellikler:</strong> <span data-i18n="featuresV">[Klima, Bluetooth, geri görüş kamerası…]</span></p>
+          </div>
+        </article>
+        <article class="car">
+          <p class="ph photo" data-i18n="carPhoto">Instagram fotoğrafı</p>
+          <div class="car-info">
+            <h3 data-i18n="carName">[Marka Model]</h3>
+            <dl class="specs">
+              <div><dt data-i18n="year">Yıl</dt><dd data-i18n="yearV">[Yıl]</dd></div>
+              <div><dt data-i18n="gear">Vites</dt><dd data-i18n="gearV">[Otomatik / Manuel]</dd></div>
+              <div><dt data-i18n="fuel">Yakıt</dt><dd data-i18n="fuelV">[Benzin / Dizel / Hibrit]</dd></div>
+              <div><dt data-i18n="seats">Koltuk</dt><dd data-i18n="seatsV">[Kişi sayısı]</dd></div>
+            </dl>
+            <p><strong data-i18n="features">Özellikler:</strong> <span data-i18n="featuresV">[Klima, Bluetooth, geri görüş kamerası…]</span></p>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <section class="scene difference" data-scene="difference" aria-labelledby="diff-h">
+      <div class="panel">
+        <h2 id="diff-h" data-i18n="diffH">Gündüz de, gece de.</h2>
+        <p data-i18n="diffP">Ofis kapanmaz; telefonu her saat biri açar.</p>
+        <div class="clock" aria-hidden="true">
+          <span data-i18n="day">19:00 · açık</span>
+          <span class="track"><span class="fill"></span></span>
+          <span data-i18n="night">03:00 · yine açık</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="flat">
+      <section class="sheet" id="kosullar" aria-labelledby="terms-h">
+        <h2 id="terms-h" data-i18n="termsH">Kiralamak için</h2>
+        <p class="lead-pay" data-i18n="pay">Ödeme sizin seçiminiz: kredi kartı, banka kartı, telefonla temassız ödeme ya da araç teslim edilirken ödeme.</p>
+        <dl class="rows">
+          <div><dt data-i18n="licence">Ehliyet</dt><dd data-i18n="licenceV">[Gerekli belge: ehliyet, kimlik ya da pasaport]</dd></div>
+          <div><dt data-i18n="age">Yaş</dt><dd data-i18n="ageV">[En az yaş]</dd></div>
+          <div><dt data-i18n="deposit">Depozito</dt><dd data-i18n="depositV">[Depozito tutarı ya da koşulu]</dd></div>
+        </dl>
+      </section>
+
+      <section class="sheet wide" aria-labelledby="insta-h">
+        <div class="insta-head">
+          <h2 id="insta-h" data-i18n="instaH">Instagram'da bizi izleyin</h2>
+          <a class="out" href="https://www.instagram.com/bus.em.rentacar/" target="_blank" rel="noopener">@bus.em.rentacar</a>
+        </div>
+        <div class="insta">
+          <p class="ph square" data-i18n="post">Instagram gönderisi</p>
+          <p class="ph square" data-i18n="post">Instagram gönderisi</p>
+          <p class="ph square" data-i18n="post">Instagram gönderisi</p>
+          <p class="ph square" data-i18n="post">Instagram gönderisi</p>
+        </div>
+      </section>
+
+      <section class="sheet wide split find" id="konum" aria-labelledby="find-h">
+        <div class="intro">
+          <h2 id="find-h" data-i18n="findH">Bizi bulun</h2>
+          <dl class="facts">
+            <div><dt data-i18n="address">Adres</dt><dd>Ziya Rızkı Caddesi, Girne 9930</dd></div>
+            <div><dt data-i18n="hours">Saatler</dt><dd data-i18n="hoursV">Her gün, 24 saat açık</dd></div>
+            <div><dt data-i18n="phone">Telefon</dt><dd><a href="tel:+905428528335">+90 542 852 83 35</a></dd></div>
+            <div><dt data-i18n="payment">Ödeme</dt><dd data-i18n="paymentV">Kredi kartı, banka kartı, temassız (NFC), teslimatta ödeme</dd></div>
+          </dl>
+          <a class="out" href="https://www.google.com/maps/search/?api=1&query=B%C3%BC%C5%9Fem%20Rent%20A%20Car%20Girne" target="_blank" rel="noopener" data-i18n="reviews">Google'da yol tarifi ve yorumlar</a>
+        </div>
+        <iframe class="map" title="Harita: Büşem Rent A Car, Girne" data-i18n-title="mapTitle"
+          src="https://maps.google.com/maps?q=B%C3%BC%C5%9Fem%20Rent%20A%20Car%2C%20Ziya%20R%C4%B1zk%C4%B1%20Cd%2C%20Girne&z=16&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+    </div>
+
+    <section class="scene ending" id="iletisim" data-scene="contact" aria-labelledby="contact-h">
+      <div class="panel dark">
+        <h2 id="contact-h" data-i18n="contactH">Bir telefonla aracınız hazır.</h2>
+        <p data-i18n="contactP">Saat kaç olursa olsun arayın ya da yazın.</p>
+        <div class="actions">
+          <a class="ts-button light" href="tel:+905428528335" data-i18n="call">Hemen ara</a>
+          <a class="ts-button quiet light" href="https://wa.me/905428528335" rel="noopener" target="_blank">WhatsApp</a>
+          <a class="ts-button quiet light" href="https://www.instagram.com/bus.em.rentacar/" rel="noopener" target="_blank">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><strong>Büşem Rent A Car</strong> · Ziya Rızkı Caddesi, Girne · <a href="tel:+905428528335">+90 542 852 83 35</a></p>
+    <p class="note" data-i18n="credits">Arka plan: örnek Akdeniz limanı ve sahil fotoğrafları (Poly Haven, CC0). Yazı tipleri: Bricolage Grotesque ve Figtree (SIL Open Font License).</p>
+  </footer>
+</body>
+</html>
