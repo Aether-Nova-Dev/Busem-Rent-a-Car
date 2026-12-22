@@ -102,11 +102,12 @@ async function startScene() {
   }
 }
 
-// 360° spin from real video frames listed in /spin/frames.json; until then the placeholder stays.
+// 360° spin from real video frames listed in spin/frames.json; until then the placeholder stays.
+const SPIN = `${import.meta.env.BASE_URL}spin/`;
 async function startSpin() {
   let frames;
   try {
-    frames = await (await fetch('/spin/frames.json')).json();
+    frames = await (await fetch(`${SPIN}frames.json`)).json();
   } catch {
     return;
   }
@@ -114,7 +115,7 @@ async function startSpin() {
   const box = document.querySelector('.spin');
   const img = box.querySelector('img');
   const input = box.querySelector('input');
-  const pics = frames.map((f) => Object.assign(new Image(), { src: `/spin/${f}` }));
+  const pics = frames.map((f) => Object.assign(new Image(), { src: `${SPIN}${f}` }));
   const n = frames.length;
   let offset = 0;
   let scrolled = 0;
