@@ -4,6 +4,7 @@ import { GroundedSkybox } from 'three/addons/objects/GroundedSkybox.js';
 // Real 360° photos (Poly Haven, CC0) projected onto a flat ground, seen from eye height.
 const EYE = 1.6;
 const RADIUS = 60;
+const PANO = `${import.meta.env.BASE_URL}pano/`; // works at / and under a sub-path such as GitHub Pages
 
 export async function createScene(canvas) {
   const renderer = new WebGLRenderer({ canvas, antialias: false });
@@ -19,7 +20,7 @@ export async function createScene(canvas) {
     return t;
   };
 
-  const [dayLow, nightLow] = await Promise.all([load('/pano/day-2048.webp'), load('/pano/night-2048.webp')]);
+  const [dayLow, nightLow] = await Promise.all([load(`${PANO}day-2048.webp`), load(`${PANO}night-2048.webp`)]);
   const scene = new Scene();
   const day = new GroundedSkybox(dayLow, EYE, RADIUS);
   const night = new GroundedSkybox(nightLow, EYE, RADIUS);
@@ -65,7 +66,7 @@ export async function createScene(canvas) {
   // Swap in sharp versions after first paint; phones keep 4K to spare GPU memory.
   const sharp = innerWidth > 900 && renderer.capabilities.maxTextureSize >= 8192 ? 8192 : 4096;
   for (const [sky, name] of [[day, 'day'], [night, 'night']]) {
-    load(`/pano/${name}-${sharp}.webp`).then((t) => {
+    load(`${PANO}${name}-${sharp}.webp`).then((t) => {
       sky.material.map.dispose();
       sky.material.map = t;
       request();
